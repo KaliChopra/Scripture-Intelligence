@@ -1,0 +1,40 @@
+# Secrets and private data
+.env
+input_data/private/
+input_data/*.xlsx
+!input_data/bhagavad_gita_dataset.xlsx
+~$*
+
+# Generated files (examples live in docs/examples)
+outputs/**
+!outputs/*/
+!outputs/*/.gitkeep
+
+# Models
+*.bin
+*.safetensors
+*.gguf
+*.pt
+models/
+
+# Fonts you may not redistribute: keep them out of assets/fonts commits
+assets/fonts/*
+!assets/fonts/NotoSerif*.ttf
+!assets/fonts/OFL-*.txt
+!assets/fonts/README.md
+
+# Python and tools
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.DS_Store
+.idea/
+.vscode/

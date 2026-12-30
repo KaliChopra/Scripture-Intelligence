@@ -1,0 +1,3 @@
+# Optional manual labels, e.g. the hand-labelled Chapters 2 and 3. Ships empty: the original labels were not supplied.
+# Add one row per verse. Rows here take priority over manual_theme in the workbook.
+scripture_name,chapter_number,verse_number,theme_label

@@ -1,0 +1,11 @@
+# Query expansion: searching any word in a group also searches the others.
+# This is a small editable word list, not something learned from the data.
+fear: [fear, afraid, fearless, fearlessness, courage, dread, anxiety]
+karma: [karma, action, work, deed, duty, labour]
+desire: [desire, craving, longing, lust, greed, wanting]
+devotion: [devotion, bhakti, worship, love of God, surrender, faith]
+discipline: [discipline, self-control, restraint, practice, steadiness, yoga]
+self-realization: [self-realization, self-knowledge, atman, inner self, liberation]
+anger: [anger, wrath, rage, fury, hatred, resentment]
+knowledge: [knowledge, wisdom, understanding, insight, discernment]
+detachment: [detachment, renunciation, non-attachment, letting go, dispassion]

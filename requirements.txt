@@ -1,0 +1,6 @@
+# Full installation. For a small one without neural models use requirements-core.txt.
+-r requirements-core.txt
+torch>=2.2
+transformers>=4.56
+sentence-transformers>=3.0
+bertopic>=0.16.4

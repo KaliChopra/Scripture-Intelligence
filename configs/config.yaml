@@ -1,0 +1,95 @@
+# Central configuration. Paths are relative to the repository root.
+project:
+  random_seed: 42
+  log_level: INFO
+
+paths:
+  # Override with the SCRIPTURE_DATASET environment variable. Keep real/private
+  # data under input_data/private/ (git-ignored).
+  dataset: input_data/bhagavad_gita_dataset.xlsx
+  ground_truth: input_data/ground_truth/chapters_2_3_labels.csv
+  outputs: outputs
+  fonts: assets/fonts
+
+data:
+  # auto = "Dataset" sheet if it has rows, otherwise the synthetic "Sample_Data" sheet.
+  sheet: auto
+  # The source sheet may hold several translations per verse. Analysis uses one
+  # row per verse: the first author listed here that is present, else the first row.
+  preferred_translation_authors: []
+  # Limit analysis to some chapters, e.g. [2, 3]. Empty = all.
+  chapters: []
+  required_fields: [scripture_name, chapter_number, verse_number, sanskrit_shloka]
+  recommended_fields: [english_translation, verse_meaning]
+
+# Known scriptures: a short code for verse IDs and the highest verse per chapter.
+# Unlisted scriptures work too; they just skip the upper-bound check.
+scriptures:
+  Bhagavad Gita:
+    code: BG
+    aliases: [Bhagavad-Gita, Bhagavadgita, Bhagvad Gita, Srimad Bhagavad Gita, Gita]
+    # Chapter 13 has 34 or 35 verses depending on the edition.
+    verses_per_chapter: [47, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 35, 27, 20, 24, 28, 78]
+  # The bundled synthetic sample.
+  SYNTHETIC Test Text A (not scripture): {code: SYNA}
+  SYNTHETIC Test Text B (not scripture): {code: SYNB}
+
+embeddings:
+  # english = translation + meaning | sanskrit = segmented shloka | combined = both
+  text_source: english
+  # Backend used wherever an algorithm is described as "BERT".
+  contextual_backend: sentence_transformer
+  use_cache: true
+  # What to do if a model cannot be loaded: "fallback" uses TF-IDF + SVD (LSA) and
+  # labels every result as such; "error" stops.
+  on_model_unavailable: fallback
+
+clustering:
+  # auto = pick the count with the best silhouette in the range; or an integer.
+  n_clusters: auto
+  n_clusters_range: [4, 20]
+  algorithms: [kmeans_tfidf, kmeans_word2vec, kmeans_bert, agglomerative_bert, hdbscan_bert, chrono_semantic_initial, chrono_semantic]
+  kmeans: {n_init: 10}
+  agglomerative: {linkage: average}
+  hdbscan: {min_cluster_size: 3, min_samples: 2, cluster_selection_method: eom}
+  chrono_semantic:
+    alpha: 0.7                 # weight of meaning vs. closeness in the text
+    chronological_cap: 6       # verse gaps beyond this count as equally far
+    normalization: max         # max | minmax (applied to the embedding distances)
+    cross_scripture: max       # max | semantic_only
+    linkage: average           # average | complete | single (ward needs raw vectors)
+
+hierarchy:
+  n_themes: auto               # auto or integer; ignored if theme_threshold is set
+  theme_threshold: null        # cut height in combined-distance units
+  subtheme_threshold: null     # null = subtheme_ratio x theme cut height
+  subtheme_ratio: 0.8
+
+evaluation:
+  sweep:
+    alphas: [0.0, 0.2, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+    caps: [3, 6, 10]
+  # as_cluster = noise points form one group; exclude = score only clustered verses.
+  noise_policy: as_cluster
+
+sandhi:
+  # fallback | lookup | command | http  (see docs/methodology.md)
+  provider: fallback
+  lookup_file: null            # "word => a+b" lines, e.g. data/sandhiset.txt you obtained
+  command: null                # list; reads JSON words on stdin, writes JSON {word: [parts]}
+  endpoint: null               # URL of a service YOU run
+  timeout_seconds: 120
+
+labeling:
+  top_terms: 8
+  use_bertopic: true
+  representative_verses: 3
+
+search:
+  top_k: 10
+  min_similarity: 0.15
+  expand_concepts: true        # uses configs/concepts.yaml
+  expansion_weight: 0.9        # related terms count slightly less than the query
+
+book:
+  template: study

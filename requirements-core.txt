@@ -1,0 +1,19 @@
+# Everything except the neural models: enough for TF-IDF, Word2Vec, LSA, clustering,
+# evaluation, search, books, the dashboard and the tests.
+numpy>=2.0
+pandas>=2.2.2
+scipy>=1.13.1
+scikit-learn>=1.5
+openpyxl>=3.1
+python-docx>=1.1
+fpdf2>=2.8.3
+uharfbuzz>=0.41
+fonttools>=4.50
+matplotlib>=3.9
+PyYAML>=6.0
+python-dotenv>=1.0
+requests>=2.31
+gensim>=4.4
+streamlit>=1.52
+pytest>=8.0
+pypdf>=5.0

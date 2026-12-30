@@ -1,0 +1,15 @@
+# Small reader: verse and translation only.
+page_size: A5
+margins_mm: {top: 15, bottom: 16, left: 15, right: 15}
+latin_font: Times New Roman
+devanagari_font: Mangal
+font_size: 11
+sanskrit_font_size: 14
+heading_font_size: 17
+line_spacing: 1.25
+verse_numbering: chapter_verse
+organize_by: chapter
+fields: [sanskrit_shloka, english_translation]
+show_theme_tags: false
+include_toc: true
+page_break_between_sections: false

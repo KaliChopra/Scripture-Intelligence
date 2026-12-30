@@ -1,0 +1,15 @@
+# Verses gathered under discovered themes and subthemes.
+page_size: A4
+margins_mm: {top: 22, bottom: 22, left: 25, right: 25}
+latin_font: Times New Roman
+devanagari_font: Mangal
+font_size: 11
+sanskrit_font_size: 15
+heading_font_size: 20
+line_spacing: 1.35
+verse_numbering: chapter_verse
+organize_by: theme
+fields: [sanskrit_shloka, english_translation, verse_meaning]
+show_theme_tags: false
+include_toc: true
+page_break_between_sections: true

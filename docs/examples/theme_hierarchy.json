@@ -1,0 +1,394 @@
+[
+  {
+    "scripture": "SYNTHETIC Test Text A (not scripture)",
+    "themes": [
+      {
+        "theme_id": 0,
+        "name": "Courage, comes, inner",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Comes, courage, unafraid",
+            "verses": [
+              "SYNA_01_001",
+              "SYNA_01_003",
+              "SYNA_02_010",
+              "SYNA_02_012"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 1,
+        "name": "Bravery, fear, removes",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Anxious, fear, traveller",
+            "verses": [
+              "SYNA_01_002",
+              "SYNA_01_004"
+            ]
+          },
+          {
+            "subtheme_id": 1,
+            "name": "Water, removes, faces",
+            "verses": [
+              "SYNA_02_011",
+              "SYNA_02_013"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 2,
+        "name": "Practice, regular, self-control",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Moderate, practice, daily",
+            "verses": [
+              "SYNA_01_005",
+              "SYNA_01_007",
+              "SYNA_01_009"
+            ]
+          },
+          {
+            "subtheme_id": 1,
+            "name": "Studies, restraint, rising",
+            "verses": [
+              "SYNA_01_006",
+              "SYNA_01_008"
+            ]
+          },
+          {
+            "subtheme_id": 2,
+            "name": "Gained, discipline, follows",
+            "verses": [
+              "SYNA_03_010",
+              "SYNA_03_011",
+              "SYNA_03_012"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 3,
+        "name": "Rage, harms, angry",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Took, rage, fruit",
+            "verses": [
+              "SYNA_01_010",
+              "SYNA_01_012"
+            ]
+          },
+          {
+            "subtheme_id": 1,
+            "name": "Furious, man, road",
+            "verses": [
+              "SYNA_01_011"
+            ]
+          },
+          {
+            "subtheme_id": 2,
+            "name": "Met, rage, holds",
+            "verses": [
+              "SYNA_03_002",
+              "SYNA_03_004"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 4,
+        "name": "Knowledge, learning, discernment",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "True, ignorance, wisdom",
+            "verses": [
+              "SYNA_01_013",
+              "SYNA_01_015",
+              "SYNA_03_006",
+              "SYNA_03_008"
+            ]
+          },
+          {
+            "subtheme_id": 1,
+            "name": "Receives, discernment, reflects",
+            "verses": [
+              "SYNA_01_014",
+              "SYNA_01_016"
+            ]
+          },
+          {
+            "subtheme_id": 2,
+            "name": "Question, leads, opens",
+            "verses": [
+              "SYNA_03_007",
+              "SYNA_03_009"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 5,
+        "name": "Peace, brings, craving",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Having, brings, hermit",
+            "verses": [
+              "SYNA_01_017",
+              "SYNA_01_019"
+            ]
+          },
+          {
+            "subtheme_id": 1,
+            "name": "Kept, peace, open",
+            "verses": [
+              "SYNA_02_015",
+              "SYNA_02_017"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 6,
+        "name": "Desire, greed, freedom",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Desire, greed, freedom",
+            "verses": [
+              "SYNA_01_018",
+              "SYNA_02_014",
+              "SYNA_02_016",
+              "SYNA_02_018"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 7,
+        "name": "Work, duty, action",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Field, duty, rest",
+            "verses": [
+              "SYNA_02_001",
+              "SYNA_02_003",
+              "SYNA_02_005"
+            ]
+          },
+          {
+            "subtheme_id": 1,
+            "name": "Tasks, matters, useful",
+            "verses": [
+              "SYNA_02_002",
+              "SYNA_02_004"
+            ]
+          },
+          {
+            "subtheme_id": 2,
+            "name": "Continues, reward, watching",
+            "verses": [
+              "SYNA_03_017",
+              "SYNA_03_018",
+              "SYNA_03_019"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 8,
+        "name": "Devotion, faith, worship",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Flower, devotion, worship",
+            "verses": [
+              "SYNA_02_006",
+              "SYNA_02_007",
+              "SYNA_02_008",
+              "SYNA_02_009"
+            ]
+          },
+          {
+            "subtheme_id": 1,
+            "name": "Grow, devotion, carries",
+            "verses": [
+              "SYNA_03_013",
+              "SYNA_03_014",
+              "SYNA_03_015",
+              "SYNA_03_016"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 9,
+        "name": "Calmed, anger, acting",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Quarrel, anger, reply",
+            "verses": [
+              "SYNA_03_001",
+              "SYNA_03_003",
+              "SYNA_03_005"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scripture": "SYNTHETIC Test Text B (not scripture)",
+    "themes": [
+      {
+        "theme_id": 0,
+        "name": "Courage, comes, inner",
+        "subthemes": [
+          {
+            "subtheme_id": 1,
+            "name": "Faced, bravely, shrinks",
+            "verses": [
+              "SYNB_01_001"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 1,
+        "name": "Bravery, fear, removes",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Anxious, fear, traveller",
+            "verses": [
+              "SYNB_01_002"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 2,
+        "name": "Practice, regular, self-control",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Moderate, practice, daily",
+            "verses": [
+              "SYNB_01_003"
+            ]
+          },
+          {
+            "subtheme_id": 3,
+            "name": "Routine, apart, falls",
+            "verses": [
+              "SYNB_01_004"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 3,
+        "name": "Rage, harms, angry",
+        "subthemes": [
+          {
+            "subtheme_id": 3,
+            "name": "Hatred, cloud, judgement",
+            "verses": [
+              "SYNB_01_005"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 4,
+        "name": "Knowledge, learning, discernment",
+        "subthemes": [
+          {
+            "subtheme_id": 3,
+            "name": "Knows, limits, reduced",
+            "verses": [
+              "SYNB_01_011",
+              "SYNB_01_012"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 5,
+        "name": "Peace, brings, craving",
+        "subthemes": [
+          {
+            "subtheme_id": 2,
+            "name": "Praise, felt, light",
+            "verses": [
+              "SYNB_01_013"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 6,
+        "name": "Desire, greed, freedom",
+        "subthemes": [
+          {
+            "subtheme_id": 0,
+            "name": "Desire, greed, freedom",
+            "verses": [
+              "SYNB_01_014"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 7,
+        "name": "Work, duty, action",
+        "subthemes": [
+          {
+            "subtheme_id": 3,
+            "name": "Idle, complete, ordinary",
+            "verses": [
+              "SYNB_01_009",
+              "SYNB_01_010"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 8,
+        "name": "Devotion, faith, worship",
+        "subthemes": [
+          {
+            "subtheme_id": 2,
+            "name": "Sing, devotees, gather",
+            "verses": [
+              "SYNB_01_007",
+              "SYNB_01_008"
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": 9,
+        "name": "Calmed, anger, acting",
+        "subthemes": [
+          {
+            "subtheme_id": 1,
+            "name": "Counted, slowly, fury",
+            "verses": [
+              "SYNB_01_006"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
